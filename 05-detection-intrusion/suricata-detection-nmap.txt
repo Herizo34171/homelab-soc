@@ -1,0 +1,5 @@
+08/18/2026-14:43:07.164599  [**] [1:2024364:5] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.230.131:56728 -> 192.168.230.130:80
+08/18/2026-14:43:07.164707  [**] [1:2024364:5] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.230.131:56720 -> 192.168.230.130:80
+08/18/2026-14:43:07.211912  [**] [1:2024364:5] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.230.131:43468 -> 192.168.230.130:80
+08/18/2026-14:43:07.217743  [**] [1:2024364:5] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.230.131:43484 -> 192.168.230.130:80
+08/18/2026-14:51:12.962054  [**] [1:2022973:1] ET INFO Possible Kali Linux hostname in DHCP Request Packet [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {UDP} 192.168.230.131:68 -> 192.168.230.254:67
